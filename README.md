@@ -13,7 +13,3 @@ Repositori kode simulasi PID diskrit untuk Tugas Besar mata kuliah **Sistem Kend
 - `make_figs.py` — Skrip untuk menghasilkan grafik perbandingan *step response* (kondisi ideal & dengan beban) serta sinyal kendali.
 - `hasil_simulasi.csv` — Data keluaran numerik hasil simulasi.
 
-## Cara Menjalankan
-1. Pastikan Python 3 dan *library* `numpy` serta `matplotlib` sudah terpasang:
-   ```bash
-   pip install numpy matplotlib
